@@ -1,0 +1,15 @@
+Quality Layer v2.0.0 files are ready locally:
+
+1. Download or copy from workspace:
+   - release_quality_layer/scorer.py  (v2.0.0 full Quality Layer)
+   - release_quality_layer/main.py    (v2.0.0 dashboard + /rules + reports)
+   - QUALITY_LAYER.md (already on GitHub)
+   - README.md (already on GitHub)
+
+2. On GitHub: upload/replace main.py and scorer.py in the repo root (or drag-drop in web UI).
+
+3. Redeploy Render (or your host).
+
+Repo: https://github.com/amiralifec/bitfa-signal-bot
+
+NFA | DYOR
